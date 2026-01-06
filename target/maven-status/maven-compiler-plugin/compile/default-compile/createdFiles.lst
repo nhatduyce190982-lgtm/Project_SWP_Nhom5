@@ -1,0 +1,3 @@
+com\mycompany\fashionstore\JakartaRestConfiguration.class
+com\mycompany\fashionstore\resources\JakartaEE10Resource.class
+controller\PageServlet.class
